@@ -1,13 +1,13 @@
 # food_320
 
-전주시 모범식당 지도 앱 프로젝트 초기 구조입니다.
+Initial project skeleton for a Jeonju restaurant map service.
 
-## 구조
+## Structure
 
-- `frontend`: Streamlit 앱
-- `backend`: FastAPI 백엔드 + sqlite3
+- `frontend`: Streamlit app
+- `backend`: FastAPI backend + sqlite3
 
-## uv 기준 초기화/실행 (로컬에 uv 설치 후)
+## Run Locally
 
 ```powershell
 # frontend
@@ -21,3 +21,22 @@ uv sync
 uv run uvicorn app.main:app --reload
 ```
 
+Endpoints:
+
+- Frontend: `http://localhost:8501`
+- Backend: `http://localhost:8000`
+- Backend Swagger: `http://localhost:8000/docs`
+- Backend Health: `http://localhost:8000/health`
+
+## Run with Docker
+
+```powershell
+cd C:\oss\food_320
+docker compose up --build
+```
+
+Stop:
+
+```powershell
+docker compose down
+```
