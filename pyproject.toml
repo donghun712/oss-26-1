@@ -1,0 +1,7 @@
+﻿[project]
+name = "food-320"
+version = "0.1.0"
+description = "Jeonju best restaurant map app workspace"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []

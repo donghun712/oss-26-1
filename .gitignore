@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.db
+.DS_Store
+*.log
+frontend/.streamlit/secrets.toml
+backend/.env
+

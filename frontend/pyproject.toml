@@ -1,0 +1,11 @@
+﻿[project]
+name = "food-320-frontend"
+version = "0.1.0"
+description = "Streamlit frontend for Jeonju best restaurant map"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "streamlit>=1.44.0",
+  "pandas>=2.2.0",
+  "requests>=2.32.0",
+]
